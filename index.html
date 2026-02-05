@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VERBALE - L'Interview Signature</title>
+  <meta name="description" content="Une interview d'1 heure pour 20 vidéos prêtes à diffuser sur vos réseaux sociaux. Solution simple et efficace avec Sandra Lou, journaliste et animatrice.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- LAUNCH BANNER -->
+  <div class="launch-banner">
+    <div class="launch-banner-content">
+      <div class="launch-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="20 12 20 22 4 22 4 12"></polyline>
+          <rect x="2" y="7" width="20" height="5"></rect>
+          <line x1="12" y1="22" x2="12" y2="7"></line>
+          <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path>
+          <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path>
+        </svg>
+      </div>
+      <div class="launch-text-wrapper">
+        <span class="launch-tag">Offre de lancement</span>
+        <p class="launch-text"><strong>Pour les 10 premiers inscrits</strong></p>
+      </div>
+      <span class="launch-tag-mobile">Offre de lancement</span>
+      <a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3jAejeC6CfuzZmT5j0H_ivx4jX6UzjJrDnCr7Gz5uTqEtaqp62_VeaL0VSHxKsktRytSCE0Vke" target="_blank" class="launch-link">
+        <span>Prendre RDV</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+          <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-glow hero-glow-center"></div>
+    <div class="hero-glow hero-glow-left"></div>
+    <div class="hero-glow hero-glow-right"></div>
+
+    <!-- Logo -->
+
+    <!-- Hero Content -->
+    <div class="hero-content">
+      <p class="hero-subtitle">Vous devez communiquer sur vos réseaux</p>
+      <h1 class="hero-title">On vous simplifie tout !</h1>
+    </div>
+
+    <!-- Video Section -->
+    <div class="hero-video">
+      <div class="video-glow"></div>
+      <div class="video-container" id="video-wrapper">
+        <!-- Miniature cliquable -->
+        <div class="video-thumbnail" id="video-thumbnail">
+          <img src="./Media/miniature.png" alt="Cliquez pour lire la vidéo" class="thumbnail-img">
+          <button class="play-btn" id="play-btn" aria-label="Lire la vidéo">
+            <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M8 5v14l11-7z"/>
+            </svg>
+          </button>
+        </div>
+        <!-- Video avec controls pour le volume -->
+        <video id="main-video" class="main-video" controls preload="metadata">
+          <source src="./Media/video.mp4" type="video/mp4">
+          Votre navigateur ne supporte pas la lecture vidéo.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE BADGES -->
+  <section class="feature-badges">
+    <div class="badges-container">
+      <div class="badge">
+        <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+        </svg>
+        <span>1h d'interview</span>
+      </div>
+      <div class="badge">
+        <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+        </svg>
+        <span>20 vidéos produites</span>
+      </div>
+      <div class="badge">
+        <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+        </svg>
+        <span>Sandra Lou, journaliste</span>
+      </div>
+      <div class="badge">
+        <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+        </svg>
+        <span>Format média pro</span>
+      </div>
+      <div class="badge">
+        <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+        </svg>
+        <span>Prêt à diffuser</span>
+      </div>
+    </div>
+    <div class="badges-cta">
+      <a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3jAejeC6CfuzZmT5j0H_ivx4jX6UzjJrDnCr7Gz5uTqEtaqp62_VeaL0VSHxKsktRytSCE0Vke" target="_blank" class="btn btn-primary">Réserver votre RDV découverte gratuit</a>
+    </div>
+  </section>
+
+  <!-- PROBLEM SECTION -->
+  <section class="problem-section" id="probleme">
+    <div class="section-glow section-glow-left"></div>
+    <div class="problem-content">
+      <div class="section-header">
+        <div class="tag tag-red">
+          <svg class="tag-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+          <span>Le problème</span>
+        </div>
+        <div class="problem-intro">
+          <p>Vous savez que vous devez être visible</p>
+          <p>sur les réseaux sociaux</p>
+          <p class="text-accent">mais vous ne savez pas produire vos vidéos !</p>
+        </div>
+      </div>
+
+      <div class="problems-grid">
+        <div class="problem-card">
+          <p>"Je ne sais pas quoi dire"</p>
+        </div>
+        <div class="problem-card">
+          <p>"Je ne suis pas à l'aise face caméra"</p>
+        </div>
+        <div class="problem-card">
+          <p>"Je n'ai pas le temps"</p>
+        </div>
+        <div class="problem-card">
+          <p>"Je ne veux pas faire une vidéo de plus pour rien"</p>
+        </div>
+      </div>
+
+      <div class="result-box">
+        <p>Résultat : <span class="text-muted">silence radio... vous ne communiquez pas sur vos réseaux.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION SECTION -->
+  <section class="solution-section" id="solution">
+    <div class="section-glow section-glow-right"></div>
+    <div class="solution-content">
+      <div class="section-header">
+        <div class="tag tag-green">
+          <svg class="tag-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          <span>La solution VERBALE</span>
+        </div>
+      </div>
+            <!-- Key message -->
+      <div class="key-message">
+        <p>Une heure d'interview préparée et guidée,<br>
+        <span class="text-accent">et vous repartez avec 20 vidéos</span><br>
+        prêtes à être diffusées</p>
+      </div>
+
+      <div class="solution-grid">
+        <!-- What it is -->
+        <div class="solution-card">
+          <h3>L'Interview Signature, c'est :</h3>
+          <ul class="check-list">
+            <li>
+              <div class="check-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </div>
+              <p><strong>1 heure d'interview</strong> avec Sandra Lou, journaliste et animatrice reconnue</p>
+            </li>
+            <li>
+              <div class="check-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </div>
+              <p><strong>préparée en amont</strong>, pour être juste et fluide</p>
+            </li>
+            <li>
+              <div class="check-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </div>
+              <p><strong>enregistrée à Paris</strong> et menée comme un vrai format média</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Result -->
+        <div class="solution-card solution-card-highlight">
+          <h3>A la clé :</h3>
+          <div class="result-number">
+            <span class="big-number">20</span>
+            <div>
+              <p class="result-label">vidéos prêtes à être diffusées</p>
+              <p class="result-sublabel">sur vos réseaux sociaux</p>
+            </div>
+          </div>
+          <div class="message-box">
+            <p>Vous parlez une fois...<br><span class="text-accent">Votre message vit longtemps !</span></p>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="cta-center">
+        <a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3jAejeC6CfuzZmT5j0H_ivx4jX6UzjJrDnCr7Gz5uTqEtaqp62_VeaL0VSHxKsktRytSCE0Vke" target="_blank" class="btn btn-primary btn-lg">Réserver mon rdv découverte</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS SECTION -->
+  <section class="benefits-section" id="avantages">
+    <div class="section-glow section-glow-center"></div>
+    <div class="benefits-content">
+      <div class="section-header">
+        <h2 class="section-title">Une heure pour parler...<br><span class="text-accent">Une parole qui dure.</span></h2>
+        <p class="section-subtitle">L'Interview Signature, c'est une solution simple et efficace pour communiquer en vidéo sur vos réseaux sociaux.</p>
+      </div>
+
+      <div class="benefits-grid">
+        <!-- Left column -->
+        <div class="benefits-column">
+          <div class="benefit-card align-right">
+            <div class="benefit-header">
+              <h3>Clarté éditoriale</h3>
+              <div class="benefit-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                </svg>
+              </div>
+            </div>
+            <p>Avant l'interview, nous préparons ensemble votre prise de parole : positionnement, messages clés, singularité. Vous savez quoi dire, pourquoi le dire et comment le dire.</p>
+          </div>
+          <div class="benefit-card align-right">
+            <div class="benefit-header">
+              <h3>Interview naturelle</h3>
+              <div class="benefit-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/>
+                </svg>
+              </div>
+            </div>
+            <p>L'interview est menée comme un vrai format média. Vous êtes accompagné(e), relancé(e), mis(e) en confiance par Sandra Lou, journaliste et animatrice reconnue.</p>
+          </div>
+        </div>
+
+        <!-- Center visual -->
+        <div class="benefits-center">
+          <div class="glowing-ring">
+            <div class="ring-outer"></div>
+            <div class="ring-inner"></div>
+            <div class="ring-content">
+              <span class="ring-number">20</span>
+              <span class="ring-label">vidéos</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right column -->
+        <div class="benefits-column">
+          <div class="benefit-card align-left">
+            <div class="benefit-header">
+              <div class="benefit-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <h3>Gain de temps</h3>
+            </div>
+            <p>Une session, une heure d'échange et on s'occupe de tout. Vous venez, vous parlez, on transforme votre parole en vidéos prêtes à être diffusées.</p>
+          </div>
+          <div class="benefit-card align-left">
+            <div class="benefit-header">
+              <div class="benefit-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 00-2.91-.09z"/>
+                  <path d="M12 15l-3-3a22 22 0 012-3.95A12.88 12.88 0 0122 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 01-4 2z"/>
+                  <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/>
+                  <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>
+                </svg>
+              </div>
+              <h3>Visibilité durable</h3>
+            </div>
+            <p>A partir de l'interview : des vidéos courtes, des punchlines, des formats pensés pour vos réseaux sociaux. Une communication cohérente, régulière et crédible.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-buttons">
+        <a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3jAejeC6CfuzZmT5j0H_ivx4jX6UzjJrDnCr7Gz5uTqEtaqp62_VeaL0VSHxKsktRytSCE0Vke" target="_blank" class="btn btn-primary btn-lg">Réserver mon RDV découverte</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SANDRA SECTION -->
+  <section class="sandra-section" id="contact">
+    <div class="section-glow section-glow-right"></div>
+    <div class="sandra-content">
+      <div class="sandra-grid">
+        <!-- Image -->
+        <div class="sandra-image-container">
+          <div class="sandra-image-wrapper">
+            <img src="./Media/signature.png" alt="Sandra Lou - Co-fondatrice de VERBALE" class="sandra-image">
+            <div class="sandra-image-overlay"></div>
+            <div class="sandra-image-info">
+            </div>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="sandra-text">
+          <h2>Un dernier mot...</h2>
+          <div class="sandra-message">
+            
+            <p>Avec L’Interview Signature, mon rôle est simple : vous aider à dire les bonnes choses, au bon moment, de la bonne manière, sans vous trahir.</p>
+            <p>Je vous guide, je vous mets à l’aise et je vous aide à faire émerger ce qui vous rend unique.</p>
+            <p><strong>Pas de posture artificielle, pas de discours formaté : juste une parole juste, claire et incarnée.</strong></p>
+            <p>Si vous souhaitez transformer votre message en un véritable levier de visibilité, prenons le temps d’en parler.</p>
+            <p>Je serai ravie de vous expliquer comment fonctionne L’Interview Signature.</p>
+          </div>
+          <p class="sandra-signature">A très vite,<br><span class="text-accent">Sandra Lou</span></p>
+        </div>
+      </div>
+
+      <!-- Calendar Integration -->
+      <div class="calendar-section">
+        <div class="calendar-header">
+          <div class="calendar-icon-wrapper">
+            <svg class="calendar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+          </div>
+          <h3 class="calendar-title">Prenez rendez-vous avec Sandra</h3>
+          <p class="calendar-subtitle">Choisissez le créneau qui vous convient pour votre RDV découverte gratuit</p>
+        </div>
+        <div class="calendar-wrapper">
+          <div class="calendar-glow"></div>
+          <div class="calendar-container">
+            <iframe 
+              src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3jAejeC6CfuzZmT5j0H_ivx4jX6UzjJrDnCr7Gz5uTqEtaqp62_VeaL0VSHxKsktRytSCE0Vke?gv=true" 
+              width="100%" 
+              height="600" 
+              frameborder="0"
+              title="Réserver un rendez-vous avec Sandra Lou"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+        <p class="calendar-note">
+          <svg class="note-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          Durée : 15 min - 100% gratuit et sans engagement
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-main">
+        <!-- Logo -->
+        <div class="footer-logo">
+          <img src="./Media/logo.png" alt="VERBALE" class="logo-img">
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Agence VERBALE - Tous droits réservés</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
